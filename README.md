@@ -3,7 +3,15 @@
 Game tebak kata ala Heads Up / Cha Yen. Frontend only: Vite + React + Tailwind v4.
 Ukuran data: **32 kategori, 4.317 kata** (`src/data/*.json`).
 
-## Jalankan
+## Main di HP (langsung, tanpa laptop)
+
+**https://albertichal.github.io/heads-up/**
+
+Hosting GitHub Pages, HTTPS otomatis, jadi sensor miring langsung aktif.
+Deploy ulang otomatis tiap push ke `main` (`.github/workflows/deploy.yml`,
+build pakai `BASE_PATH=/heads-up/`).
+
+## Jalankan lokal
 
 ```bash
 npm install
