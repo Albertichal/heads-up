@@ -1,7 +1,7 @@
 # Heads Up! — Tebak Kata
 
 Game tebak kata ala Heads Up / Cha Yen. Frontend only: Vite + React + Tailwind v4.
-Ukuran data: **32 kategori, 4.317 kata** (`src/data/*.json`).
+Ukuran data: **38 kategori, 4.513 kata** (`src/data/*.json`).
 
 ## Main di HP (langsung, tanpa laptop)
 
